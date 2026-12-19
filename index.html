@@ -122,19 +122,37 @@
     <div class="wrap">
       <div class="contact-box">
         <div><div class="kicker">Contact</div><h2>Have an idea worth building?</h2><p>Tell us what you're working on. We're interested in thoughtful collaborations, creative projects and new opportunities.</p></div>
-        <a class="btn" href="mailto:">CONTACT DFA GROUP</a>
+<a class="btn" href="mailto:contact.dfagroup@gmail.com">
+  CONTACT DFA GROUP
+</a>
       </div>
-      <p style="font-size:11px;color:#687984;margin-top:28px">Contact email to be added. Update the contact button's mailto link in index.html once your official business email is ready.</p>
     </div>
   </section>
 </main>
-<footer><div class="wrap footer-inner"><div class="footer-brand"><img src="assets/dfa-group-logo.webp" alt=""><b>DFA GROUP</b></div><div class="footer-small">© <span id="year"></span> DFA Group. Built to stand out.</div></div></footer>
+<footer>
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img src="assets/dfa-group-logo.webp" alt="">
+      <b>DFA GROUP</b>
+    </div>
+    <div class="footer-small">
+      DFA GROUP © 2026. ALL RIGHTS RESERVED.
+    </div>
+  </div>
+</footer>
 <script>
   const menuButton=document.getElementById('menuButton');
   const navLinks=document.getElementById('navLinks');
-  menuButton.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));});
-  navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuButton.setAttribute('aria-expanded','false');}));
-  document.getElementById('year').textContent=new Date().getFullYear();
+  menuButton.addEventListener('click',()=>{
+    const open=navLinks.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded',String(open));
+  });
+  navLinks.querySelectorAll('a').forEach(link=>
+    link.addEventListener('click',()=>{
+      navLinks.classList.remove('open');
+      menuButton.setAttribute('aria-expanded','false');
+    })
+  );
 </script>
 </body>
 </html>
