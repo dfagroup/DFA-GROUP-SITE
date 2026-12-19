@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DFA Group — creative, digital and business solutions built to stand out.">
+  <meta name="theme-color" content="#101820">
+  <title>DFA Group | Built to Stand Out</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#101820;--navy:#142331;--blue:#24445b;--silver:#c7d0d7;--muted:#667582;--paper:#f5f7f8;--white:#fff;--line:#e2e7ea;--accent:#9bb4c5}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--white);line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(16,24,32,.08)}
+    nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{display:flex;align-items:center;gap:12px}.brand img{width:62px;height:54px;object-fit:contain}.brand span{font:800 15px Manrope,sans-serif;letter-spacing:.12em}.links{display:flex;align-items:center;gap:29px;font-size:13px;font-weight:600;color:#52616c}.links a:hover{color:#101820}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;background:var(--ink);color:white;border-radius:4px;font-weight:700;font-size:13px;letter-spacing:.02em;transition:.2s}.nav-cta:hover,.btn:hover{background:#34536a;transform:translateY(-2px)}.menu{display:none;background:none;border:0;font-size:24px}
+    .hero{background:linear-gradient(115deg,#101820 0%,#172a38 60%,#24445b 100%);color:white;position:relative;overflow:hidden}.hero:after{content:"DFA";position:absolute;right:-35px;bottom:-155px;font:800 clamp(250px,38vw,520px)/1 Manrope,sans-serif;color:rgba(255,255,255,.035);letter-spacing:-.1em;pointer-events:none}.hero-inner{position:relative;z-index:1;padding:112px 0 118px;max-width:760px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.22em;font-weight:700;color:#a9c0cf}.hero h1{font:800 clamp(42px,7vw,76px)/1.08 Manrope,sans-serif;letter-spacing:-.055em;margin:22px 0}.hero h1 em{font-style:normal;color:#a9c0cf}.hero p{max-width:570px;color:#d2dce2;font-size:17px;margin:0 0 32px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn.light{background:white;color:var(--ink)}.btn.outline{border:1px solid rgba(255,255,255,.35);background:transparent}.hero-note{margin-top:58px;color:#9fb0bb;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+    section{padding:92px 0}.section-head{max-width:650px;margin-bottom:42px}.kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#6d8493;font-weight:700}.section-head h2{font:800 clamp(30px,4vw,45px)/1.18 Manrope,sans-serif;letter-spacing:-.045em;margin:12px 0}.section-head p{color:var(--muted);margin:0;font-size:16px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-panel{background:var(--paper);padding:38px;border-left:3px solid var(--blue)}.about-panel strong{font:700 19px Manrope}.about-panel p{color:var(--muted);margin-bottom:0}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}.stat{padding:18px;border:1px solid var(--line)}.stat b{display:block;font:800 19px Manrope}.stat span{font-size:12px;color:var(--muted)}
+    .services{background:var(--paper)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:white;border:1px solid var(--line);padding:28px 25px;min-height:245px;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 15px 35px rgba(16,24,32,.07)}.num{font:700 12px Manrope;color:#8297a5;letter-spacing:.12em}.card h3{font:700 19px Manrope;margin:23px 0 10px}.card p{font-size:14px;color:var(--muted);margin:0}.card .tag{display:inline-block;margin-top:22px;font-size:10px;text-transform:uppercase;letter-spacing:.13em;color:#476276;font-weight:700}
+    .approach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:35px}.step{border-top:1px solid #cfd8de;padding-top:19px}.step b{font:800 27px Manrope;color:#9aabb6}.step h3{font:700 17px Manrope;margin:12px 0 7px}.step p{font-size:14px;color:var(--muted);margin:0}
+    .leadership{background:#111d27;color:white}.leadership .section-head p{color:#b6c2ca}.profile{display:flex;align-items:center;gap:24px;padding:30px;border:1px solid rgba(255,255,255,.16);max-width:700px}.profile-mark{width:76px;height:76px;flex:none;border:1px solid rgba(255,255,255,.22);border-radius:50%;display:grid;place-items:center;font:800 23px Manrope;color:#b7cbd8}.profile h3{font:700 20px Manrope;margin:0}.profile .role{font-size:12px;color:#a9c0cf;letter-spacing:.08em;text-transform:uppercase}.profile p{font-size:14px;color:#c1cbd1;margin:8px 0 0}
+    .contact{background:#eaf0f3}.contact-box{display:flex;justify-content:space-between;align-items:center;gap:35px}.contact-box h2{font:800 clamp(30px,4vw,43px)/1.15 Manrope;letter-spacing:-.04em;margin:10px 0}.contact-box p{color:#5f707c;max-width:560px;margin:0}
+    footer{background:#0c141b;color:#c4cdd3;padding:30px 0}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}.footer-brand{display:flex;align-items:center;gap:10px}.footer-brand img{width:48px;height:42px;object-fit:contain;background:white;border-radius:3px}.footer-brand b{font:800 12px Manrope;letter-spacing:.12em}.footer-small{font-size:11px;color:#82909a}
+    @media(max-width:800px){.links{display:none;position:absolute;top:78px;left:0;right:0;background:white;padding:20px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.about-grid{grid-template-columns:1fr;gap:30px}.cards{grid-template-columns:1fr 1fr}.approach-grid{grid-template-columns:1fr;gap:25px}.contact-box{align-items:flex-start;flex-direction:column}}
+    @media(max-width:520px){section{padding:68px 0}.hero-inner{padding:82px 0 90px}.hero p{font-size:15px}.cards{grid-template-columns:1fr}.profile{align-items:flex-start;padding:22px}.footer-inner{align-items:flex-start;flex-direction:column}.brand img{width:53px}}
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="DFA Group home"><img src="assets/dfa-group-logo.webp" alt="DFA Group logo"><span>DFA GROUP</span></a>
+      <div class="links" id="navLinks">
+        <a href="#about">About</a><a href="#services">Services</a><a href="#approach">Our approach</a><a href="#leadership">Leadership</a><a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="#contact">GET IN TOUCH</a>
+      <button class="menu" id="menuButton" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="hero-inner">
+        <div class="eyebrow">Independent thinking. Forward momentum.</div>
+        <h1>Built to<br><em>stand out.</em></h1>
+        <p>DFA Group brings creative thinking and practical digital solutions together to help ideas take shape and businesses move forward.</p>
+        <div class="hero-actions"><a class="btn light" href="#services">EXPLORE OUR SERVICES</a><a class="btn outline" href="#about">DISCOVER DFA GROUP</a></div>
+        <div class="hero-note">Creativity · Strategy · Digital solutions</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <div class="section-head">
+            <div class="kicker">Who we are</div>
+            <h2>Ideas deserve more than just a starting point.</h2>
+            <p>DFA Group is an emerging organization focused on creative services, digital solutions and business development. We aim to turn ideas into clear, thoughtful and useful work.</p>
+          </div>
+          <a class="btn" href="#contact">START A CONVERSATION</a>
+        </div>
+        <div>
+          <div class="about-panel">
+            <strong>Our direction</strong>
+            <p>Build with purpose. Communicate with clarity. Keep looking for better ways to create value.</p>
+            <div class="stats">
+              <div class="stat"><b>01</b><span>Think strategically</span></div>
+              <div class="stat"><b>02</b><span>Create intentionally</span></div>
+              <div class="stat"><b>03</b><span>Keep improving</span></div>
+              <div class="stat"><b>04</b><span>Move forward</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">What we do</div>
+        <h2>Services built around ideas and execution.</h2>
+        <p>Our initial service areas bring together creative direction, digital presence and practical business support.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="num">01 / DIGITAL</div><h3>Website & Digital Presence</h3><p>Website planning, design direction and digital experiences that help organizations present themselves clearly online.</p><span class="tag">Digital solutions</span></article>
+        <article class="card"><div class="num">02 / BRAND</div><h3>Branding & Identity</h3><p>Brand concepts, visual direction, identity systems and consistent messaging that give an organization a recognizable presence.</p><span class="tag">Creative services</span></article>
+        <article class="card"><div class="num">03 / CREATIVE</div><h3>Design & Content</h3><p>Creative assets and communication materials for projects, campaigns, presentations and online platforms.</p><span class="tag">Creative development</span></article>
+        <article class="card"><div class="num">04 / STRATEGY</div><h3>Business Development</h3><p>Early-stage planning, opportunity research and structured ideas to help shape projects and business initiatives.</p><span class="tag">Strategy & growth</span></article>
+        <article class="card"><div class="num">05 / RESEARCH</div><h3>Research & Planning</h3><p>Organized research, competitor reviews and planning support to help inform thoughtful decisions.</p><span class="tag">Business support</span></article>
+        <article class="card"><div class="num">06 / PROJECTS</div><h3>Project Support</h3><p>Help defining project goals, organizing deliverables and keeping creative or digital work moving in the right direction.</p><span class="tag">Project development</span></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="approach">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">How we work</div><h2>A clear process. A purposeful result.</h2><p>Good work starts with understanding the goal and making each next step count.</p></div>
+      <div class="approach-grid">
+        <div class="step"><b>01</b><h3>Understand</h3><p>Define the objective, audience, needs and constraints before jumping into solutions.</p></div>
+        <div class="step"><b>02</b><h3>Develop</h3><p>Explore ideas, establish a direction and build a practical plan for the work.</p></div>
+        <div class="step"><b>03</b><h3>Deliver & improve</h3><p>Present the work clearly, review what can be better and keep quality at the center.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="leadership" id="leadership">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Leadership</div><h2>Driven by a clear vision.</h2><p>DFA Group is guided by an entrepreneurial mindset and a commitment to building with intention.</p></div>
+      <div class="profile">
+        <div class="profile-mark">LC</div>
+        <div><h3>Luis Castillo</h3><div class="role">Known professionally as DogFanAshi · Founder & CEO</div><p>Oversees DFA Group's vision, strategic direction, branding and development, with a focus on exploring opportunities and building the organization for the long term.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-box">
+        <div><div class="kicker">Contact</div><h2>Have an idea worth building?</h2><p>Tell us what you're working on. We're interested in thoughtful collaborations, creative projects and new opportunities.</p></div>
+        <a class="btn" href="mailto:">CONTACT DFA GROUP</a>
+      </div>
+      <p style="font-size:11px;color:#687984;margin-top:28px">Contact email to be added. Update the contact button's mailto link in index.html once your official business email is ready.</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-inner"><div class="footer-brand"><img src="assets/dfa-group-logo.webp" alt=""><b>DFA GROUP</b></div><div class="footer-small">© <span id="year"></span> DFA Group. Built to stand out.</div></div></footer>
+<script>
+  const menuButton=document.getElementById('menuButton');
+  const navLinks=document.getElementById('navLinks');
+  menuButton.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));});
+  navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuButton.setAttribute('aria-expanded','false');}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
